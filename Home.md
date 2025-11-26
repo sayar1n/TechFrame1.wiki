@@ -112,7 +112,7 @@
 
 ### 2.4. ER-диаграмма
 
-![alt text](image-1.png)
+![image-1](https://github.com/user-attachments/assets/f6ca599a-31fd-44b2-b844-3d9bda023110)
 
 Сущности:
 
