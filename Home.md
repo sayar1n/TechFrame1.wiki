@@ -80,7 +80,7 @@
 
 Монолитное веб-приложение:
 
-![alt text](image-3.png)
+![alt text](image-2.png)
 
 * **Frontend:** Next.js + SCSS
 * **Backend:** FastAPI + SQLAlchemy
