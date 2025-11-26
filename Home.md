@@ -61,7 +61,9 @@
 ### 1.6. Use Case анализ
 
 В документе представлены все ключевые сценарии: регистрация, вход, работа с проектами и дефектами, аналитика.
-![alt text](image.png)
+
+<img width="360" height="847" alt="image" src="https://github.com/user-attachments/assets/5428c5d3-7c43-45cb-a900-a679d8312ea0" />
+
 
 ---
 
@@ -80,7 +82,7 @@
 
 Монолитное веб-приложение:
 
-![alt text](image-2.png)
+![image-2](https://github.com/user-attachments/assets/7396f5a5-4339-45b9-b24a-86f59ca89791)
 
 * **Frontend:** Next.js + SCSS
 * **Backend:** FastAPI + SQLAlchemy
@@ -139,7 +141,7 @@
 
 Основные модули:
 
-![alt text](image-2.png)
+![image-3](https://github.com/user-attachments/assets/970e0c28-44d3-4adf-95de-e8abcbfae765)
 
 * Users/Auth
 * Projects
